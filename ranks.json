@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 02:44:13 UTC",
+    "last_updated": "2026-12-06 01:59:04 UTC",
     "indices": {
         "NIFTY 50": {
             "rolling_3Y": 13.29
@@ -37,9 +37,9 @@
     },
     "peer_groups": {
         "Aggressive Hybrid": {
-            "q1": 16.79,
-            "q2": 14.91,
-            "q3": 13.38,
+            "q1": 16.82,
+            "q2": 14.84,
+            "q3": 13.35,
             "top_3": [
                 "JM Aggressive Hybrid Fund - Annual Bonus Option - Principal Units (22.04%)",
                 "JM Aggressive Hybrid Fund (22.04%)",
@@ -97,9 +97,9 @@
             ]
         },
         "Credit Risk": {
-            "q1": 10.75,
-            "q2": 8.67,
-            "q3": 8.11,
+            "q1": 10.41,
+            "q2": 8.53,
+            "q3": 7.98,
             "top_3": [
                 "DSP Credit Risk Fund (14.85%)",
                 "HSBC Credit Risk Fund (11.8%)",
@@ -107,9 +107,9 @@
             ]
         },
         "ELSS": {
-            "q1": 19.15,
-            "q2": 17.49,
-            "q3": 16.14,
+            "q1": 18.91,
+            "q2": 17.44,
+            "q3": 16.07,
             "top_3": [
                 "SBI ELSS Tax Saver Fund (24.81%)",
                 "Motilal Oswal ELSS Tax Saver Fund (24.65%)",
@@ -117,13 +117,13 @@
             ]
         },
         "Equity Savings": {
-            "q1": 11.48,
+            "q1": 11.38,
             "q2": 10.61,
             "q3": 8.95,
             "top_3": [
-                "HSBC Equity Savings Fund (14.06%)",
                 "Kotak Equity Savings Fund (12.5%)",
-                "Sundaram Equity Savings Fund (Formerly Known as Principal Equity Savings Fund) - GROWTH (12.43%)"
+                "Sundaram Equity Savings Fund (Formerly Known as Principal Equity Savings Fund) - GROWTH (12.43%)",
+                "UTI - Equity Savings Fund (11.64%)"
             ]
         },
         "Flexi Cap": {
@@ -288,7 +288,6 @@
         }
     },
     "fund_medians": {
-        "140382": 16.0,
         "119019": 14.97,
         "118624": 18.95,
         "118546": 15.85,
@@ -434,6 +433,7 @@
         "133868": 10.06,
         "119082": 14.85,
         "120711": 8.67,
+        "119741": 7.98,
         "119798": 8.24,
         "130314": 8.39,
         "128051": 7.94,
@@ -441,7 +441,6 @@
         "130722": 9.31,
         "120764": 7.98,
         "119544": 13.28,
-        "150159": 19.16,
         "118540": 19.53,
         "147541": 20.62,
         "119773": 17.54,
@@ -491,7 +490,7 @@
         "144312": 8.12,
         "135120": 10.61,
         "147496": 10.31,
-        "151060": 14.06,
+        "146457": 11.04,
         "140444": 11.44,
         "145693": 11.53,
         "144490": 11.64,
@@ -932,8 +931,9 @@
         "151113": 20.94,
         "120486": 24.83,
         "120751": 18.91,
-        "119741": 7.98,
-        "146457": 11.04
+        "140382": 16.0,
+        "150159": 19.16,
+        "151060": 14.06
     },
     "index_history": {
         "NIFTY 50": [
